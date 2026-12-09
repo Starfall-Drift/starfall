@@ -1,5 +1,5 @@
 # Allies
-
+#Starfall - Prices adjusted to base 100
 - type: listing
   id: UplinkHoloparaKit
   name: uplink-holopara-kit-name
@@ -8,9 +8,9 @@
   productEntity: BoxHoloparasite
   discountCategory: usualDiscounts
   discountDownTo:
-    Telecrystal: 8
+    Telecrystal: 30 #Starfall - 8 -> 30
   cost:
-    Telecrystal: 12
+    Telecrystal: 60 #Starfall - 12 -> 60
   categories:
   - UplinkAllies
   conditions:
@@ -27,16 +27,16 @@
   icon: { sprite: Objects/Devices/communication.rsi, state: old-radio-urist }
   discountCategory: usualDiscounts
   discountDownTo:
-    Telecrystal: 7
+    Telecrystal: 7 #Starfall - 7 -> 30
   cost:
-    Telecrystal: 11
+    Telecrystal: 50 #Starfall - 11 -> 50
   categories:
   - UplinkAllies
   conditions:
-    - !type:StoreWhitelistCondition
-      blacklist:
-        tags:
-          - NukeOpsUplink
+  - !type:StoreWhitelistCondition
+    blacklist:
+      tags:
+      - NukeOpsUplink
 
 - type: listing
   id: UplinkReinforcementRadioSyndicateNukeops # Version for Nukeops that spawns another nuclear operative without the uplink.
@@ -45,14 +45,14 @@
   productEntity: ReinforcementRadioSyndicateNukeops
   icon: { sprite: Objects/Devices/communication.rsi, state: old-radio-nukeop }
   cost:
-    Telecrystal: 30
+    Telecrystal: 125 #Starfall - 30 -> 125
   categories:
   - UplinkAllies
   conditions:
-    - !type:StoreWhitelistCondition
-      whitelist:
-        tags:
-          - NukeOpsUplink
+  - !type:StoreWhitelistCondition
+    whitelist:
+      tags:
+      - NukeOpsUplink
 
 - type: listing
   id: UplinkReinforcementRadioSyndicateCyborgAssault
@@ -61,14 +61,14 @@
   productEntity: ReinforcementRadioSyndicateCyborgAssault
   icon: { sprite: Objects/Devices/communication.rsi, state: old-radio-borg-assault }
   cost:
-    Telecrystal: 65
+    Telecrystal: 250 #Starfall - 65 -> 250
   categories:
-    - UplinkAllies
+  - UplinkAllies
   conditions:
-    - !type:StoreWhitelistCondition
-      whitelist:
-        tags:
-          - NukeOpsUplink
+  - !type:StoreWhitelistCondition
+    whitelist:
+      tags:
+      - NukeOpsUplink
 
 - type: listing
   id: UplinkReinforcementRadioSyndicateAncestor
@@ -78,16 +78,16 @@
   icon: { sprite: Objects/Devices/communication.rsi, state: old-radio-ancestor }
   discountCategory: usualDiscounts
   discountDownTo:
-    Telecrystal: 4
+    Telecrystal: 20 #Starfall - 4 -> 20
   cost:
-    Telecrystal: 6
+    Telecrystal: 30 #Starfall - 6 -> 30
   categories:
   - UplinkAllies
   conditions:
-    - !type:StoreWhitelistCondition
-      blacklist:
-        tags:
-          - NukeOpsUplink
+  - !type:StoreWhitelistCondition
+    blacklist:
+      tags:
+      - NukeOpsUplink
 
 - type: listing
   id: UplinkReinforcementRadioSyndicateAncestorNukeops # Version for Nukeops that spawns a syndicate monkey with the NukeOperative component.
@@ -97,24 +97,27 @@
   icon: { sprite: Objects/Devices/communication.rsi, state: old-radio-ancestor }
   discountCategory: usualDiscounts
   discountDownTo:
-    Telecrystal: 4
+    Telecrystal: 20 #Starfall - 4 -> 20
   cost:
-    Telecrystal: 6
+    Telecrystal: 30 #Starfall - 6 -> 30
   categories:
   - UplinkAllies
   conditions:
-    - !type:StoreWhitelistCondition
-      whitelist:
-        tags:
-          - NukeOpsUplink
+  - !type:StoreWhitelistCondition
+    whitelist:
+      tags:
+      - NukeOpsUplink
 
 - type: listing
   id: UplinkCarpDehydrated
   name: uplink-carp-dehydrated-name
   description: uplink-carp-dehydrated-desc
   productEntity: DehydratedSpaceCarp
-  cost:
+  discountCategory: usualDiscounts
+  discountDownTo: #Starfall - Add a discount
     Telecrystal: 1
+  cost:
+    Telecrystal: 6 #Starfall - 1 -> 6
   categories:
   - UplinkAllies
   conditions:
@@ -131,11 +134,11 @@
   productEntity: ReinforcementRadioSyndicateSyndiCat
   discountCategory: usualDiscounts
   discountDownTo:
-    Telecrystal: 3
+    Telecrystal: 15 #Starfall - 3 -> 15
   cost:
-    Telecrystal: 6
+    Telecrystal: 30 #Starfall - 6 -> 30
   categories:
-    - UplinkAllies
+  - UplinkAllies
 
 - type: listing
   id: UplinkSyndicatePersonalAI
@@ -146,7 +149,7 @@
   cost:
     Telecrystal: 1
   categories:
-    - UplinkAllies
+  - UplinkAllies
   conditions:
   - !type:ListingLimitedStockCondition
     stock: 1

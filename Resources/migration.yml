@@ -1135,3 +1135,9 @@ DrinkWaterJug: JugWater
 
 #2026-09-05
 AsimovCircuitBoard: CrewsimovCircuitBoard
+
+#2026-11-12 Starfall - TC reshift to 100 base
+BaseUplinkRadio20TC: BaseUplinkRadio100TC
+BaseUplinkRadio25TC: BaseUplinkRadio125TC
+BaseUplinkRadio40TC: BaseUplinkRadio225TC
+BaseUplinkRadio60TC: BaseUplinkRadio350TC

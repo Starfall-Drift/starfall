@@ -1,5 +1,5 @@
 # Job
-
+#Starfall - Prices adjusted to base 100
 - type: listing
   id: uplinkGatfruitSeeds
   name: uplink-gatfruit-seeds-name
@@ -7,9 +7,9 @@
   productEntity: GatfruitSeeds
   discountCategory: usualDiscounts
   discountDownTo:
-    Telecrystal: 3
+    Telecrystal: 10 #Starfall - 3 -> 10
   cost:
-    Telecrystal: 6
+    Telecrystal: 30 #Starfall - 6 -> 30
   categories:
   - UplinkJob
   conditions:
@@ -24,9 +24,9 @@
   productEntity: HolyHandGrenade
   discountCategory: rareDiscounts
   discountDownTo:
-    Telecrystal: 14
+    Telecrystal: 50 #Starfall - 14 -> 50
   cost:
-    Telecrystal: 20
+    Telecrystal: 100 #Starfall - 20 -> 100
   categories:
   - UplinkJob
   conditions:
@@ -41,9 +41,9 @@
   productEntity: RevolverCapGunFake
   discountCategory: rareDiscounts
   discountDownTo:
-    Telecrystal: 2
+    Telecrystal: 5 #Starfall - 2 -> 5
   cost:
-    Telecrystal: 3
+    Telecrystal: 15 #Starfall - 3 -> 15
   categories:
   - UplinkJob
   conditions:
@@ -59,9 +59,9 @@
   productEntity: ClusterBananaPeel
   discountCategory: rareDiscounts
   discountDownTo:
-    Telecrystal: 3
+    Telecrystal: 15 #Starfall - 3 -> 15
   cost:
-    Telecrystal: 5
+    Telecrystal: 25 #Starfall - 5 -> 25
   categories:
   - UplinkJob
   conditions:
@@ -77,9 +77,9 @@
   productEntity: BoxHoloclown
   discountCategory: rareDiscounts
   discountDownTo:
-    Telecrystal: 6
+    Telecrystal: 20 #Starfall - 6 -> 20
   cost:
-    Telecrystal: 12
+    Telecrystal: 45 #Starfall - 12 -> 45
   categories:
   - UplinkJob
   conditions:
@@ -91,12 +91,12 @@
   id: uplinkHotPotato
   name: uplink-hot-potato-name
   description: uplink-hot-potato-desc
+  productEntity: HotPotato
   discountCategory: usualDiscounts
   discountDownTo:
-    Telecrystal: 2
-  productEntity: HotPotato
+    Telecrystal: 10 #Starfall - 2 -> 10
   cost:
-    Telecrystal: 4
+    Telecrystal: 20 #Starfall - 4 -> 20
   categories:
   - UplinkJob
   conditions:
@@ -111,18 +111,18 @@
   id: UplinkChimpUpgradeKit
   name: uplink-chimp-upgrade-kit-name
   description: uplink-chimp-upgrade-kit-desc
-  productEntity: WeaponPistolCHIMPUpgradeKit
+  productEntity: WeaponPistolCHIMPUpgradeKit #Starfall - Reorganize the yaml a little to make it more uniform
   discountCategory: usualDiscounts
   discountDownTo:
-    Telecrystal: 2
+    Telecrystal: 10 #Starfall - 2 -> 10
   cost:
-    Telecrystal: 4
+    Telecrystal: 20 #Starfall - 4 -> 20
   categories:
   - UplinkJob
   conditions:
-    - !type:BuyerDepartmentCondition
-      whitelist:
-      - Science
+  - !type:BuyerDepartmentCondition
+    whitelist:
+    - Science
 
 - type: listing
   id: uplinkProximityMine
@@ -131,9 +131,9 @@
   productEntity: WetFloorSignMineExplosive
   discountCategory: rareDiscounts
   discountDownTo:
-    Telecrystal: 2
+    Telecrystal: 10 #Starfall - 2 -> 10
   cost:
-    Telecrystal: 5 # was 4, with my buff made it 5 to be closer to minibomb -panzer
+    Telecrystal: 25 #Starfall - 5 -> 25
   categories:
   - UplinkJob
   conditions:
@@ -150,12 +150,12 @@
   name: uplink-syndicate-sponge-box-name
   description: uplink-syndicate-sponge-box-desc
   icon: { sprite:  Objects/Misc/monkeycube.rsi, state: box}
+  productEntity: SyndicateSpongeBox #Starfall - Reorganize the yaml a little to make it more uniform
   discountCategory: rareDiscounts
   discountDownTo:
-    Telecrystal: 2
-  productEntity: SyndicateSpongeBox
+    Telecrystal: 10 #Starfall - 2 -> 10
   cost:
-    Telecrystal: 4
+    Telecrystal: 20 #Starfall - 4 -> 20
   categories:
   - UplinkJob
   conditions:
@@ -173,9 +173,9 @@
   productEntity: CaneSheathFilled
   discountCategory: rareDiscounts
   discountDownTo:
-    Telecrystal: 2
+    Telecrystal: 8 #Starfall - 2 -> 8
   cost:
-    Telecrystal: 3
+    Telecrystal: 15 #Starfall - 3 -> 15
   categories:
   - UplinkJob
   conditions:
@@ -191,9 +191,9 @@
   productEntity: CombatBakeryKit
   discountCategory: usualDiscounts
   discountDownTo:
-    Telecrystal: 2
+    Telecrystal: 10 #Starfall - 2 -> 10
   cost:
-    Telecrystal: 4
+    Telecrystal: 20 #Starfall - 4 -> 20
   categories:
   - UplinkJob
   conditions:
@@ -210,9 +210,9 @@
   productEntity: ClothingBackpackDuffelAcolyteBundle
   discountCategory: veryRareDiscounts
   discountDownTo:
-    Telecrystal: 3
+    Telecrystal: 15 #Starfall - 3 -> 15
   cost:
-    Telecrystal: 4
+    Telecrystal: 20 #Starfall - 4 -> 20
   categories:
   - UplinkJob
   conditions:
@@ -228,9 +228,9 @@
   productEntity: SawAdvanced
   discountCategory: rareDiscounts
   discountDownTo:
-    Telecrystal: 1
+    Telecrystal: 5 #Starfall - 1 -> 5
   cost:
-    Telecrystal: 2
+    Telecrystal: 20 #Starfall - 2 -> 20
   categories:
   - UplinkJob
   conditions:
@@ -245,9 +245,9 @@
   productEntity: WeaponSubMachineGunBriefcase
   discountCategory: veryRareDiscounts
   discountDownTo:
-    Telecrystal: 10
+    Telecrystal: 35 #Starfall - 10 -> 35
   cost:
-    Telecrystal: 14
+    Telecrystal: 55 #Starfall - 14 -> 55
   categories:
   - UplinkJob
   conditions:
