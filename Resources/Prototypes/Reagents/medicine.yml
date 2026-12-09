@@ -856,8 +856,8 @@
       effects:
       - !type:EvenHealthChange
         conditions:
-        - !type:TotalDamageCondition # Starfall - Restore removed functionality, look at the balance of this again later
-          max: 40
+        - !type:MobStateCondition # no healing in crit so that dedicated single damage type meds can still have a niche.
+          mobstate: Alive
         damage:
           Brute: -1
           Burn: -1
