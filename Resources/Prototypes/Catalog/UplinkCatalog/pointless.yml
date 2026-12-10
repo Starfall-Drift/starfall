@@ -1,5 +1,5 @@
 # Pointless
-
+#Starfall - Prices adjusted to base 100
 - type: listing
   id: UplinkBarberScissors
   name: uplink-barber-scissors-name
@@ -45,6 +45,8 @@
   name: uplink-syndicate-stamp-name
   description: uplink-syndicate-stamp-desc
   productEntity: RubberStampSyndicate
+  cost:
+    Telecrystal: 1 #Starfall - Bring a price back
   categories:
   - UplinkPointless
   conditions:
@@ -57,7 +59,7 @@
   description: uplink-cat-ears-desc
   productEntity: ClothingHeadHatCatEars
   cost:
-    Telecrystal: 26
+    Telecrystal: 101 #Starfall - 26 -> 101
   categories:
   - UplinkPointless
   conditions:
@@ -71,6 +73,8 @@
   name: uplink-outlaw-hat-name
   description: uplink-outlaw-hat-desc
   productEntity: ClothingHeadHatOutlawHat
+  cost:
+    Telecrystal: 1 #Starfall - Bring a price back
   categories:
   - UplinkPointless
   conditions:
@@ -93,7 +97,7 @@
   description: uplink-costume-pyjama-desc
   productEntity: ClothingBackpackDuffelSyndicatePyjamaBundle
   cost:
-    Telecrystal: 2
+    Telecrystal: 5 #Starfall - 2 -> 5
   categories:
   - UplinkPointless
 
@@ -103,7 +107,7 @@
   description: uplink-costume-clown-desc
   productEntity: ClothingBackpackDuffelSyndicateCostumeClown
   cost:
-    Telecrystal: 2
+    Telecrystal: 3 #Starfall - 2 -> 3
   categories:
   - UplinkPointless
 
@@ -113,7 +117,7 @@
   description: uplink-carp-suit-bundle-desc
   productEntity: ClothingBackpackDuffelSyndicateCarpSuit
   cost:
-    Telecrystal: 2
+    Telecrystal: 15 #Starfall - 1 -> 15
   categories:
   - UplinkPointless
 
@@ -122,22 +126,26 @@
   name: uplink-operative-suit-name
   description: uplink-operative-suit-desc
   productEntity: ClothingUniformJumpsuitOperative
+  cost:
+    Telecrystal: 1 #Starfall - Bring a price back
   categories:
   - UplinkPointless
-  conditions:
-  - !type:ListingLimitedStockCondition
-    stock: 1
+  #conditions:
+  #- !type:ListingLimitedStockCondition
+  #  stock: 1
 
 - type: listing
   id: UplinkOperativeSkirt
   name: uplink-operative-skirt-name
   description: uplink-operative-skirt-desc
   productEntity: ClothingUniformJumpskirtOperative
+  cost:
+    Telecrystal: 1 #Starfall - Bring a price back
   categories:
   - UplinkPointless
-  conditions:
-  - !type:ListingLimitedStockCondition
-    stock: 1
+  #conditions:
+  #- !type:ListingLimitedStockCondition
+  #  stock: 1
 
 - type: listing
   id: UplinkBalloon
@@ -145,7 +153,7 @@
   description: uplink-balloon-desc
   productEntity: BalloonSyn
   cost:
-    Telecrystal: 20
+    Telecrystal: 100 #Starfall - 20 -> 100
   categories:
   - UplinkPointless
   conditions:
@@ -159,22 +167,26 @@
   name: uplink-scarf-syndie-red-name
   description: uplink-scarf-syndie-red-desc
   productEntity: ClothingNeckScarfStripedSyndieRed
+  cost:
+    Telecrystal: 1 #Starfall - Bring a price back
   categories:
   - UplinkPointless
-  conditions:
-  - !type:ListingLimitedStockCondition
-    stock: 1
+  #conditions:
+  #- !type:ListingLimitedStockCondition
+  #  stock: 1
 
 - type: listing
   id: UplinkScarfSyndieGreen
   name: uplink-scarf-syndie-green-name
   description: uplink-scarf-syndie-green-desc
   productEntity: ClothingNeckScarfStripedSyndieGreen
+  cost:
+    Telecrystal: 1 #Starfall - Bring a price back
   categories:
-    - UplinkPointless
-  conditions:
-  - !type:ListingLimitedStockCondition
-    stock: 1
+  - UplinkPointless
+  #conditions:
+  #- !type:ListingLimitedStockCondition
+  #  stock: 1
 
 - type: listing
   id: UplinkSyndicateBusinessCard
@@ -182,7 +194,7 @@
   description: uplink-business-card-desc
   productEntity: SyndicateBusinessCard
   categories:
-    - UplinkPointless
+  - UplinkPointless
   conditions:
   - !type:ListingLimitedStockCondition
     stock: 3
@@ -194,7 +206,7 @@
   icon: { sprite: /Textures/Objects/Tools/Decoys/operative_decoy.rsi, state: folded }
   productEntity: ClothingBackpackDuffelSyndicateDecoyKitFilled
   cost:
-    Telecrystal: 1
+    Telecrystal: 20 #Starfall - 1 -> 20
   categories:
   - UplinkPointless
 

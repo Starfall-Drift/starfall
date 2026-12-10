@@ -1,12 +1,12 @@
 # Deception
-
+#Starfall - Prices adjusted to base 100
 - type: listing
   id: UplinkSyndicateIDCard
   name: uplink-syndicate-id-card-name
   description: uplink-syndicate-id-card-desc
   productEntity: SyndicateIDCard
   cost:
-    Telecrystal: 1
+    Telecrystal: 2 #Starfall - 1 -> 2
   categories:
   - UplinkDeception
 
@@ -17,9 +17,9 @@
   productEntity: AgentIDCard
   discountCategory: veryRareDiscounts
   discountDownTo:
-    Telecrystal: 1
+    Telecrystal: 3 #Starfall - 1 -> 3
   cost:
-    Telecrystal: 3
+    Telecrystal: 15 #Starfall - 3 -> 15
   categories:
   - UplinkDeception
 
@@ -30,9 +30,9 @@
   productEntity: StealthBox
   discountCategory: usualDiscounts
   discountDownTo:
-    Telecrystal: 2
+    Telecrystal: 10 #Starfall - 2 -> 10
   cost:
-    Telecrystal: 5
+    Telecrystal: 20 #Starfall - 5 -> 20
   categories:
   - UplinkDeception
 
@@ -43,9 +43,9 @@
   productEntity: ChameleonProjector
   discountCategory: rareDiscounts
   discountDownTo:
-    Telecrystal: 2
+    Telecrystal: 15 #Starfall - 2 -> 15
   cost:
-    Telecrystal: 3
+    Telecrystal: 20 #Starfall - 3 -> 20
   categories:
   - UplinkDeception
 
@@ -57,9 +57,9 @@
   productEntity: BoxEncryptionKeySyndie # Two for the price of one
   discountCategory: usualDiscounts
   discountDownTo:
-    Telecrystal: 1
+    Telecrystal: 2 #Starfall - 1 -> 3
   cost:
-    Telecrystal: 2
+    Telecrystal: 5 #Starfall - 2 -> 5
   categories:
   - UplinkDeception
 
@@ -70,7 +70,7 @@
   icon: { sprite: /Textures/Objects/Devices/encryption_keys.rsi, state: ai_label }
   productEntity: EncryptionKeyBinarySyndicate
   cost:
-    Telecrystal: 1
+    Telecrystal: 5 #Starfall - 1 -> 5
   categories:
   - UplinkDeception
 
@@ -80,7 +80,7 @@
   description: uplink-cyberpen-desc
   productEntity: CyberPen
   cost:
-    Telecrystal: 1
+    Telecrystal: 10 #Starfall - 1 -> 10
   categories:
   - UplinkDeception
 
@@ -103,11 +103,11 @@
   discountDownTo:
     Telecrystal: 2
   cost:
-    Telecrystal: 4
+    Telecrystal: 10 #Starfall - 4 -> 10
   categories:
-    - UplinkDeception
+  - UplinkDeception
 
-# - type: listing
+#Starfall comment - This item doesnt even exist in game - type: listing
 #   id: UplinkGigacancerScanner
 #   name: Ultragigacancer Health Analyzer
 #   description: Works like a normal health analyzer, other than giving everyone it scans ultragigacancer.
@@ -124,9 +124,9 @@
   productEntity: SyndicateBombFake
   discountCategory: usualDiscounts
   discountDownTo:
-    Telecrystal: 1
+    Telecrystal: 4 #Starfall - 1 -> 4
   cost:
-    Telecrystal: 4
+    Telecrystal: 10 #Starfall - 4 -> 10
   categories:
   - UplinkDeception
   restockTime: 1800
@@ -143,9 +143,9 @@
   productEntity: SyndicateBombFake
   discountCategory: usualDiscounts
   discountDownTo:
-    Telecrystal: 1
+    Telecrystal: 4 #Starfall - 1 -> 4
   cost:
-    Telecrystal: 4
+    Telecrystal: 10 #Starfall - 4 -> 10
   categories:
   - UplinkDeception
   conditions:
@@ -159,8 +159,11 @@
   name: uplink-travel-camera-name
   description: uplink-travel-camera-desc
   productEntity: TravelCamera
+  discountCategory: usualDiscounts
+  discountDownTo:
+    Telecrystal: 1 #Starfall - Add discount
   cost:
-    Telecrystal: 1
+    Telecrystal: 4 #Starfall - 1 -> 4
   categories:
   - UplinkDeception
 
@@ -169,8 +172,11 @@
   name: uplink-smuggler-satchel-name
   description: uplink-smuggler-satchel-desc
   productEntity: ClothingBackpackSatchelSmugglerUnanchored
+  discountCategory: usualDiscounts
+  discountDownTo:
+    Telecrystal: 1 #Starfall - Add discount
   cost:
-    Telecrystal: 1
+    Telecrystal: 5 #Starfall - 1 -> 5
   categories:
   - UplinkDeception
 

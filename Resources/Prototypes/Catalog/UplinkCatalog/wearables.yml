@@ -1,12 +1,15 @@
 # Wearables
-
+#Starfall - Prices adjusted to base 100
 - type: listing
   id: UplinkJetpack
   name: uplink-black-jetpack-name
   description: uplink-black-jetpack-desc
   productEntity: JetpackBlackFilled
+  discountCategory: veryRareDiscounts
+  discountDownTo:
+    Telecrystal: 2 #Starfall - Reimplement discounts
   cost:
-    Telecrystal: 1
+    Telecrystal: 10 #Starfall - 1 -> 10
   categories:
   - UplinkWearables
 
@@ -15,8 +18,11 @@
   name: uplink-chest-rig-name
   description: uplink-chest-rig-desc
   productEntity: ClothingBeltMilitaryWebbing
+  discountCategory: rareDiscounts
+  discountDownTo:
+    Telecrystal: 2 #Starfall - Reimplement discounts
   cost:
-    Telecrystal: 1
+    Telecrystal: 5 #Starfall - 1 -> 5
   categories:
   - UplinkWearables
 
@@ -25,14 +31,14 @@
   name: uplink-chameleon-name
   description: uplink-chameleon-desc
   productEntity: ClothingBackpackChameleonFillAgent
-  icon: { sprite: /Textures/Clothing/Uniforms/Jumpsuits/Color/rainbow.rsi, state: icon }
+  icon: { sprite: /Textures/Clothing/Uniforms/Jumpsuit/Color/rainbow.rsi, state: icon }
   discountCategory: usualDiscounts
   discountDownTo:
-    Telecrystal: 2
+    Telecrystal: 5 #Starfall - 2 -> 5
   cost:
-    Telecrystal: 4
+    Telecrystal: 20 #Starfall - 4 -> 20
   categories:
-    - UplinkWearables
+  - UplinkWearables
 
 - type: listing
   id: UplinkClothingNoSlipsShoes
@@ -41,9 +47,9 @@
   productEntity: ClothingShoesChameleonNoSlips
   discountCategory: veryRareDiscounts
   discountDownTo:
-    Telecrystal: 1
+    Telecrystal: 5 #Starfall - 1 -> 5
   cost:
-    Telecrystal: 2
+    Telecrystal: 20 #Starfall - 2 -> 20
   categories:
   - UplinkWearables
 
@@ -54,9 +60,9 @@
   productEntity: ClothingOuterVestWeb
   discountCategory: usualDiscounts
   discountDownTo:
-    Telecrystal: 3
+    Telecrystal: 7 #Starfall - 3 -> 7
   cost:
-    Telecrystal: 5
+    Telecrystal: 5 #Starfall - 5 -> 15
   categories:
   - UplinkWearables
 
@@ -67,9 +73,9 @@
   productEntity: ClothingOuterVestWebElite
   discountCategory: usualDiscounts
   discountDownTo:
-    Telecrystal: 3
+    Telecrystal: 7 #Starfall - 3 -> 7
   cost:
-    Telecrystal: 5
+    Telecrystal: 5 #Starfall - 5 -> 15
   categories:
   - UplinkWearables
 
@@ -80,9 +86,9 @@
   productEntity: ClothingShoesBootsMagSyndie
   discountCategory: usualDiscounts
   discountDownTo:
-    Telecrystal: 1
+    Telecrystal: 5 #Starfall - 1 -> 5
   cost:
-    Telecrystal: 2
+    Telecrystal: 10 #Starfall - 2 -> 10
   categories:
   - UplinkWearables
 
@@ -92,8 +98,11 @@
   description: uplink-eva-syndie-desc
   icon: { sprite: /Textures/Clothing/OuterClothing/Suits/eva_syndicate.rsi, state: icon }
   productEntity: ClothingBackpackDuffelSyndicateEVABundle
+  discountCategory: rareDiscounts
+  discountDownTo:
+    Telecrystal: 1 #Starfall - Reimplement discount
   cost:
-    Telecrystal: 1
+    Telecrystal: 5 #Starfall - 1 -> 5
   categories:
   - UplinkWearables
 
@@ -105,9 +114,9 @@
   productEntity: ClothingOuterHardsuitCarp
   discountCategory: rareDiscounts
   discountDownTo:
-    Telecrystal: 2
+    Telecrystal: 10 #Starfall - 2 -> 10
   cost:
-    Telecrystal: 3
+    Telecrystal: 20 #Starfall - 3 -> 20
   categories:
   - UplinkWearables
 
@@ -119,9 +128,9 @@
   productEntity: ClothingBackpackDuffelSyndicateHardsuitBundle
   discountCategory: veryRareDiscounts
   discountDownTo:
-    Telecrystal: 4
+    Telecrystal: 20 #Starfall - 4 -> 20
   cost:
-    Telecrystal: 7
+    Telecrystal: 40 #Starfall - 7 -> 40
   categories:
   - UplinkWearables
 
@@ -132,7 +141,7 @@
   icon: { sprite: /Textures/Clothing/OuterClothing/Armor/syndie-raid.rsi, state: icon }
   productEntity: ClothingBackpackSyndicateRaidBundle
   cost:
-    Telecrystal: 8
+    Telecrystal: 50 #Starfall - 8 -> 50
   categories:
   - UplinkWearables
   conditions:
@@ -141,37 +150,43 @@
       tags:
       - NukeOpsUplink
 
-- type: listing
+- type: listing #Starfall - Bring this back to the traitor uplink.
   id: UplinkHardsuitSyndieElite
   name: uplink-hardsuit-syndieelite-name
   description: uplink-hardsuit-syndieelite-desc
   icon: { sprite: /Textures/Clothing/OuterClothing/Hardsuits/syndieelite.rsi, state: icon }
   productEntity: ClothingBackpackDuffelSyndicateEliteHardsuitBundle
+  discountCategory: veryRareDiscounts
+  discountDownTo:
+    Telecrystal: 30 #Starfall - Reimplement discounts
   cost:
-    Telecrystal: 12
+    Telecrystal: 60 #Starfall - 12 -> 60
   categories:
   - UplinkWearables
-  conditions:
-  - !type:StoreWhitelistCondition
-    whitelist:
-      tags:
-      - NukeOpsUplink
+  #conditions:
+  #- !type:StoreWhitelistCondition
+  #  whitelist:
+  #    tags:
+  #    - NukeOpsUplink
 
-- type: listing
+- type: listing #Starfall - Bring this back to the traitor uplink.
   id: UplinkClothingOuterHardsuitJuggernaut
   name: uplink-clothing-outer-hardsuit-juggernaut-name
   description: uplink-clothing-outer-hardsuit-juggernaut-desc
   icon: { sprite: /Textures/Structures/Storage/Crates/syndicate.rsi, state: icon }
   productEntity: CrateCybersunJuggernautBundle
+  discountCategory: veryRareDiscounts
+  discountDownTo:
+    Telecrystal: 30 #Starfall - Reimplement discounts
   cost:
-    Telecrystal: 12
+    Telecrystal: 60 #Starfall - 12 -> 60
   categories:
   - UplinkWearables
-  conditions:
-  - !type:StoreWhitelistCondition
-    whitelist:
-      tags:
-      - NukeOpsUplink
+  #conditions:
+  #- !type:StoreWhitelistCondition
+  #  whitelist:
+  #    tags:
+  #    - NukeOpsUplink
 
 - type: listing
   id: UplinkClothingEyesHudSyndicate
@@ -179,21 +194,24 @@
   description: uplink-clothing-eyes-hud-syndicate-desc
   productEntity: ClothingEyesHudSyndicate
   cost:
-    Telecrystal: 2
+    Telecrystal: 10
   categories:
-    - UplinkWearables
+  - UplinkWearables
   conditions:
-    - !type:StoreWhitelistCondition
-      whitelist:
-        tags:
-          - NukeOpsUplink
+  - !type:StoreWhitelistCondition
+    whitelist:
+      tags:
+      - NukeOpsUplink
 
 - type: listing
   id: UplinkBackpackSyndicate
   name: uplink-backpack-syndicate-name
   description: uplink-backpack-syndicate-desc
   productEntity: ClothingBackpackSyndicate
+  discountCategory: veryRareDiscounts
+  discountDownTo:
+    Telecrystal: 1 #Starfall - Reimplement discounts
   cost:
-    Telecrystal: 2
+    Telecrystal: 10 #Starfall - 2 -> 10
   categories:
-    - UplinkWearables
+  - UplinkWearables
