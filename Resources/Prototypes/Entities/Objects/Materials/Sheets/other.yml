@@ -72,11 +72,18 @@
       map: ["base"]
   - type: Item
     heldPrefix: plasma
+  - type: Extractable
+    grindableSolutionName: plasma
   - type: Solution
     solution:
       reagents:
       - ReagentId: Plasma
         Quantity: 10
+  - type: Tag
+    tags:
+    - Sheet
+    - ConstructionMaterial
+    - PlasmaSheet
 
 - type: entity
   parent: SheetPlasma
@@ -191,6 +198,13 @@
         Quantity: 8
       - ReagentId: Radium
         Quantity: 2
+  - type: Extractable
+    grindableSolutionName: food
+  - type: Tag
+    tags:
+    - Sheet
+    - ConstructionMaterial
+    - UraniumSheet
 
 - type: entity
   parent: SheetUranium
